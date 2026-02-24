@@ -3,7 +3,7 @@ body {
     background-image: url(assets/foto\ capa\ site\ top.jpg);
     background-repeat: no repeat;
     background-size: cover;
-    color: blue;
+    color: red;
 }
 img {
 height: 400px;
@@ -11,7 +11,7 @@ border: 5px solid blue;
 border-radius: 60px;
 }
 p{
-color: blue;
+color: white;
 
 }
 
